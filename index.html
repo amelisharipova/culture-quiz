@@ -98,14 +98,14 @@ const Q=[
 {q:"You want to major in something your family thinks is a bad idea.",o:[["i","I pick what I want"],["c","I'd seriously weigh what they think"]]},
 {q:"Your dream job offer is across the country, far from your family.",o:[["c","Look for something closer to home"],["i","Take it"]]},
 {q:"Your group project picks an idea you think is worse than yours.",o:[["c","Go with the group"],["i","Keep pushing for my idea"]]},
-{q:"Your friends invite you on a trip over Thanksgiving. Your family expects you home.",o:[["i","Go on the trip"],["c","Go home"]]},
-{q:"Your parents are paying for part of your wedding and want to invite 50 relatives you barely know.",o:[["c","Invite them, it matters to my family"],["i","It's my wedding, I decide"]]},
-{q:"You get your first real paycheck.",o:[["i","Spend it or save it for myself"],["c","Use some of it to help my family"]]},
+{q:"You didn't go home for fall break. Now your friends are all going on a trip over Thanksgiving, and your family really wants you home.",o:[["i","Go on the trip"],["c","Go home"]]},
+{q:"Your parents are paying for half your wedding and want to invite 50 relatives you've met maybe once.",o:[["c","Invite them, it matters to my family"],["i","It's my wedding, I decide"]]},
+{q:"You get your first $600 paycheck from your campus job. You've been saving for concert tickets. Your mom mentions money is tight at home this month, but she isn't asking you for anything.",o:[["i","Buy the tickets"],["c","Send some of it home anyway"]]},
 {q:"At a family dinner, a relative says something you strongly disagree with.",o:[["i","Push back"],["c","Let it go so dinner isn't ruined"]]},
-{q:"Your proudest moments are usually…",o:[["i","When I did something on my own"],["c","When I made my family or team proud"]]},
+{q:"Your parents don't like the person you're dating.",o:[["c","Their opinion would really matter to me"],["i","It's my call, not theirs"]]},
 {q:"When you have a big decision to make, you usually…",o:[["i","Figure it out on my own"],["c","Talk it through with family or friends first"]]}
 ];
-const N=Q.length,K="ind-or-col-v3";
+const N=Q.length,K="ind-or-col-v6";
 let ans=[];
 try{ans=JSON.parse(localStorage.getItem(K))||[]}catch(e){ans=[]}
 const quiz=document.getElementById("quiz"),see=document.getElementById("see"),res=document.getElementById("result");
